@@ -1,16 +1,25 @@
-# e_commerce_app
+E-Commerce Clothing App
+An interactive Flutter-based e-commerce application designed for browsing and purchasing clothing items with a smooth and user-friendly shopping experience.
 
-A new Flutter project.
+Features
+User authentication using Firebase
+Role-based access control (Admin/User)
+Product browsing and detailed views
+Shopping cart functionality
+Order placement with user details
+Real-time data handling with Firebase
 
-## Getting Started
+Tech Stack
+Frontend: Flutter (Dart)
+Backend: Firebase
+Authentication: Firebase Auth
+Database: Cloud Firestore
 
-This project is a starting point for a Flutter application.
+Project Objective
+To build a responsive and scalable mobile shopping application with secure authentication and seamless user experience.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Future Improvements
+Payment gateway integration
+Order tracking system
+Wishlist functionality
+Advanced admin dashboard
